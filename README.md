@@ -1,4 +1,5 @@
 📊 HR Analytics Dashboard
+
 A Power BI project that brings key HR insights into one interactive report --- helping users understand the workforce, attrition, compensation, performance, recruitment, and training in one place.
 🎯 Project Purpose
 HR data can be spread across different tables and reports. This dashboard brings those details together so users can explore patterns, compare key areas, and make better-informed decisions.
